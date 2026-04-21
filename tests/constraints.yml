@@ -1,0 +1,19 @@
+models:
+  - name: m_emp
+    columns:
+      - name: empno
+        tests:
+          - not_null
+          - unique
+  - name: stg_employee
+    columns:
+      - name: emp_id
+        tests:
+          - not_null
+          - unique        
+          
+          
+      
+  
+
+

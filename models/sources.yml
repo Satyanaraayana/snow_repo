@@ -1,0 +1,13 @@
+sources:
+  - name: s1
+    database: dev_db
+    schema: bronze
+    tables:
+      - name: emp
+        description: Emp source table
+  - name: s2
+    database: dev_db
+    schema: silver
+    tables:
+      - name: employee
+        description: Employee source table
